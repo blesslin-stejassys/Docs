@@ -1,5 +1,6 @@
 # Sentry Infrastructure Documentation
 
+
 ## 1. Introduction
 
 Sentry is our **real-time error tracking and performance monitoring** tool used across both backend and mobile applications.  
